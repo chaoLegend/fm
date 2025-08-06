@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 30MB
+      max-request-size: 100MB
+  datasource:
+    url: jdbc:mysql://116.198.245.250:3307/nature_fm?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=GMT%2B8
+    username: root
+    password: cha0@katherine
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  # MinIO配置
+  minio:
+    endpoint: http://116.198.245.250:9000
+    accessKey: admin
+    secretKey: cha0@katherine
+    bucketName: nature-fm-audio
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  type-aliases-package: com.naturefm.backend.model.entity
+  configuration:
+    map-underscore-to-camel-case: true
+
+logging:
+  level:
+    com.naturefm.backend.mapper: debug
+    com.naturefm.backend.service: info
+    com.naturefm.backend.controller: info

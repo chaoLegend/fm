@@ -1,0 +1,15 @@
+com\naturefm\backend\service\SoundscapeService.class
+com\naturefm\backend\service\impl\CategoryServiceImpl.class
+com\naturefm\backend\service\CategoryService.class
+com\naturefm\backend\BackendApplication.class
+com\naturefm\backend\controller\AudioController.class
+com\naturefm\backend\model\entity\Category.class
+com\naturefm\backend\model\entity\Soundscape.class
+com\naturefm\backend\service\impl\SoundscapeServiceImpl.class
+com\naturefm\backend\config\MinioConfig.class
+com\naturefm\backend\controller\SoundscapeController.class
+com\naturefm\backend\service\impl\AudioUploadServiceImpl.class
+com\naturefm\backend\service\AudioUploadService.class
+com\naturefm\backend\mapper\CategoryMapper.class
+com\naturefm\backend\mapper\SoundscapeMapper.class
+com\naturefm\backend\controller\CategoryController.class
